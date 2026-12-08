@@ -1,4 +1,5 @@
 let lastScrollY = window.scrollY;
+let menuOpenedAt = 0;
 const header = document.querySelector(".header");
 
 // При завантаженні явно показуємо навбар
@@ -7,7 +8,9 @@ header.classList.remove("hidden");
 window.addEventListener("scroll", () => {
   const currentScrollY = window.scrollY;
 
+  // меню відкрите, а юзер гортає — закриваємо меню
   if (header.classList.contains("header--mobile")) {
+    if (Math.abs(currentScrollY - menuOpenedAt) > 30) setMenu(false);
     lastScrollY = currentScrollY;
     return;
   }
@@ -27,6 +30,7 @@ window.addEventListener("scroll", () => {
 const menuIcon = document.querySelector(".menu-icon");
 
 function setMenu(open) {
+  if (open) menuOpenedAt = window.scrollY;
   menuIcon.classList.toggle("menu-icon--active", open);
   header.classList.toggle("header--mobile", open);
   menuIcon.setAttribute("aria-expanded", open);
@@ -40,4 +44,9 @@ menuIcon.addEventListener("click", () => {
 // закриваємо меню після кліку на пункт
 document.querySelectorAll(".header__nav a").forEach((link) => {
   link.addEventListener("click", () => setMenu(false));
+});
+
+// тап повз меню — закриваємо
+document.addEventListener("click", (e) => {
+  if (!header.contains(e.target)) setMenu(false);
 });
