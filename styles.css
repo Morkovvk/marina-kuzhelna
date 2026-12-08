@@ -279,7 +279,7 @@ h3 {
 
 /* дві групи робіт: «Анімація у співпраці з:» та «Інше:» */
 .listing__group + .listing__group {
-  margin-top: var(--space-xxl);
+  margin-top: var(--space-l);
 }
 
 .listing__group-title {
