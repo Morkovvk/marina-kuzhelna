@@ -277,10 +277,22 @@ h3 {
   white-space: normal;
 }
 
+/* дві групи робіт: «Анімація у співпраці з:» та «Інше:» */
+.listing__group + .listing__group {
+  margin-top: var(--space-xxl);
+}
+
+.listing__group-title {
+  margin: 0 0 var(--space-l);
+  font-size: 26px;
+  font-weight: 400;
+  text-align: center;
+}
+
 .listing__wrapper {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-xl);
+  gap: var(--space-l);
   justify-content: center;
 }
 
