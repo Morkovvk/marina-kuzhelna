@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- список сторінок сайту для пошуковиків (Google Search Console) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://morkovvk.github.io/maryna-kuzhelna/</loc>
+  </url>
+  <url>
+    <loc>https://morkovvk.github.io/maryna-kuzhelna/pages/details.html</loc>
+  </url>
+  <url>
+    <loc>https://morkovvk.github.io/maryna-kuzhelna/pages/tbwt.html</loc>
+  </url>
+  <url>
+    <loc>https://morkovvk.github.io/maryna-kuzhelna/pages/myr.html</loc>
+  </url>
+  <url>
+    <loc>https://morkovvk.github.io/maryna-kuzhelna/pages/licht.html</loc>
+  </url>
+  <url>
+    <loc>https://morkovvk.github.io/maryna-kuzhelna/pages/leya.html</loc>
+  </url>
+  <url>
+    <loc>https://morkovvk.github.io/maryna-kuzhelna/pages/zavirshovani.html</loc>
+  </url>
+  <url>
+    <loc>https://morkovvk.github.io/maryna-kuzhelna/pages/schmalgauzen.html</loc>
+  </url>
+  <url>
+    <loc>https://morkovvk.github.io/maryna-kuzhelna/pages/university.html</loc>
+  </url>
+  <url>
+    <loc>https://morkovvk.github.io/maryna-kuzhelna/pages/vivienmort.html</loc>
+  </url>
+</urlset>
