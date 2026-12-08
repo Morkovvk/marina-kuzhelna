@@ -19,8 +19,9 @@
   overflow: hidden;
   width: 100%;
   padding: 0;
+  /* за замовчуванням — горизонтальні кадри 16:9 */
   --slide-width: 520px;
-  --slide-height: 390px;
+  --slide-height: 293px;
   --slide-offset: 360px;
 }
 
@@ -114,7 +115,7 @@
 @media (max-width: 575px) {
   .carousel {
     --slide-width: 260px;
-    --slide-height: 195px;
+    --slide-height: 146px;
     --slide-offset: 170px;
   }
 
@@ -143,24 +144,33 @@
   }
 }
 
+/* на широкому екрані карусель не потрібна — всі кадри в ряд.
+   .carousel попереду — щоб правило мало 2 класи, як .carousel__slide.is-center,
+   і перемагало його (бо стоїть нижче у файлі) */
 @media (min-width: 768px) {
-  .carousel--vertical .carousel__track {
+  .carousel .carousel__track {
     display: flex;
     justify-content: center;
     gap: var(--space-s);
     height: auto;
   }
 
-  .carousel--vertical .carousel__slide {
+  .carousel .carousel__slide {
     position: static;
-    width: 200px;
+    flex: 1;
+    min-width: 0;
     height: auto;
     transform: none;
     opacity: 1;
     cursor: default;
   }
 
-  .carousel--vertical .carousel__arrow {
+  .carousel--vertical .carousel__slide {
+    flex: none;
+    width: 200px;
+  }
+
+  .carousel .carousel__arrow {
     display: none;
   }
 }
