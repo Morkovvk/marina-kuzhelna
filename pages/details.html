@@ -34,6 +34,7 @@
     <link rel="icon" href="../image/anim.ico" type="image/x-icon" />
     <link rel="stylesheet" href="../styles.css" type="text/css" />
     <link rel="stylesheet" href="../css/pages.css" type="text/css" />
+    <link rel="stylesheet" href="../css/about.css" type="text/css" />
   </head>
 
   <body>
@@ -72,82 +73,121 @@
       </div>
     </header>
 
+    <!-- відео-фон: стоїть на місці, сторінка прокручується поверх нього -->
+    <div class="bg-blur"></div>
+    <video
+      id="promo"
+      class="bg-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="../image/about_me/about_poster.jpg"
+    >
+      <source src="../media/about_me.mp4" type="video/mp4" />
+    </video>
+    <div class="bg-shade"></div>
+
     <main class="main">
-      <section>
+      <section class="container intro">
+        <h1 class="intro__title" data-i18n="header_name">Марина Кужельна</h1>
+        <button
+          class="sound-btn"
+          type="button"
+          data-sound="promo"
+          aria-pressed="false"
+        >
+          <span class="sound-btn__label" data-i18n="sound_on"
+            >🔇 Увімкнути звук</span
+          >
+          <span class="sound-btn__label" data-i18n="sound_off" hidden
+            >🔊 Вимкнути звук</span
+          >
+        </button>
+      </section>
+
+      <section class="panel">
         <div class="container">
-          <h1 class="details__title" data-i18n="header_name">
-            Марина Кужельна
-          </h1>
+            <p class="details" data-i18n="child">
+              З дитинства я занурювалась у світ творчості: знімала короткометражні
+              фільми, навчалась монтажу, малювала, створювала декорації, займалась
+              рукоділлям. Згодом це захоплення привело мене до анімації. Музика,
+              особливо її глибокі, змістовні фрагменти, викликала у мені сильні
+              емоції — саме вони ставали основою для майбутніх сюжетів.
+            </p>
 
-          <p class="details" data-i18n="child">
-            З дитинства я занурювалась у світ творчості: знімала короткометражні
-            фільми, навчалась монтажу, малювала, створювала декорації, займалась
-            рукоділлям. Згодом це захоплення привело мене до анімації. Музика,
-            особливо її глибокі, змістовні фрагменти, викликала у мені сильні
-            емоції — саме вони ставали основою для майбутніх сюжетів.
-          </p>
+            <p class="details" data-i18n="university">
+              Вступила до Київського національного університету театру, кіно і
+              телебачення імені Івана Карпенка-Карого, обравши спеціальність
+              «режисура анімаційного кіно». Тут з’явилися мої перші авторські
+              анімаційні короткометражки.
+            </p>
 
-          <p class="details" data-i18n="university">
-            Вступила до Київського національного університету театру, кіно і
-            телебачення імені Івана Карпенка-Карого, обравши спеціальність
-            «режисура анімаційного кіно». Тут з’явилися мої перші авторські
-            анімаційні короткометражки.
-          </p>
+            <p class="details" data-i18n="coop">
+              Наразі я зосереджуюсь переважно на створенні музичних кліпів, однак
+              працюю також над анімаціями для театрів, поезії, мультиплікаційними
+              проєктами та іншими творчими форматами. Відкрита до співпраці та
+              нових ідей.
+            </p>
 
-          <p class="details" data-i18n="coop">
-            Наразі я зосереджуюсь переважно на створенні музичних кліпів, однак
-            працюю також над анімаціями для театрів, поезії, мультиплікаційними
-            проєктами та іншими творчими форматами. Відкрита до співпраці та
-            нових ідей.
-          </p>
-
-          <div class="carousel">
-            <button
-              class="carousel__arrow carousel__arrow--prev"
-              type="button"
-              aria-label="Попередній кадр"
-            >
-              <
-            </button>
-
-            <div class="carousel__track">
+          <div class="bento">
+            <figure class="bento__tall bento__licoris">
               <img
-                class="carousel__slide"
-                src="../image/prolog.jpg"
+                src="../image/about_me/licoris.jpg"
+                width="1018"
+                height="1400"
+                loading="lazy"
+                alt="Постер фільму «Лікоріс» Марини Кужельної: ляльки-циркачі на тлі червоної завіси."
+                data-i18n-alt="alt_details_4"
+              />
+              <figcaption data-i18n="caption_details_1">«Лікоріс» — фільм Марини Кужельної</figcaption>
+            </figure>
+            <figure class="bento__wide bento__concert">
+              <img
+                src="../image/about_me/tbwt_concert.jpg"
+                width="1080"
+                height="810"
+                loading="lazy"
+                alt="Концерт гурту «Теорія Розбитих Вікон»: на великому екрані за сценою — анімація Марини."
+                data-i18n-alt="alt_details_5"
+              />
+              <figcaption data-i18n="caption_details_2">Анімація на концерті «Теорії Розбитих Вікон»</figcaption>
+            </figure>
+            <figure class="bento__tall bento__sprya">
+              <img
+                src="../image/about_me/sprya.JPG"
+                width="1162"
+                height="1600"
+                loading="lazy"
+                alt="Афіша показу анімаційних робіт «Сприйя»."
+                data-i18n-alt="alt_details_2"
+              />
+              <figcaption data-i18n="caption_details_3">Афіша показу «Сприйя»</figcaption>
+            </figure>
+            <figure class="bento__prolog">
+              <img
+                src="../image/about_me/prolog.jpg"
                 width="1223"
                 height="863"
                 loading="lazy"
                 alt="Диплом за найкращу анімаційну роботу на фестивалі Пролог 2024."
                 data-i18n-alt="alt_details_1"
               />
+              <figcaption data-i18n="caption_details_4">Диплом фестивалю «Пролог 2024»</figcaption>
+            </figure>
+            <figure class="bento__spryam">
               <img
-                class="carousel__slide"
-                src="../image/sprya.JPG"
-                width="1162"
-                height="1600"
-                loading="lazy"
-                alt="Афіша до анімаційного показу робіт."
-                data-i18n-alt="alt_details_2"
-              />
-              <img
-                class="carousel__slide"
-                src="../image/sprya_m.JPG"
+                src="../image/about_me/sprya_m.JPG"
                 width="1600"
                 height="1066"
                 loading="lazy"
-                alt="Марина розповідає про свої роботи на анімаційному показі."
+                alt="Марина розповідає про свої роботи на показі анімаційних робіт «Сприйя»."
                 data-i18n-alt="alt_details_3"
               />
-            </div>
-
-            <button
-              class="carousel__arrow carousel__arrow--next"
-              type="button"
-              aria-label="Наступний кадр"
-            >
-              >
-            </button>
+              <figcaption data-i18n="caption_details_5">На показі «Сприйя»</figcaption>
+            </figure>
           </div>
+
           <a class="btn" href="../index.html" data-i18n="b_back">
             Повернутися на головну</a
           >
@@ -155,10 +195,36 @@
       </section>
     </main>
 
+    <!-- перегляд фото на весь екран (відкривається з js/about.js) -->
+    <dialog class="lightbox" aria-label="Перегляд фото">
+      <p class="lightbox__counter"></p>
+      <button class="lightbox__close" type="button" aria-label="Закрити">
+        ×
+      </button>
+      <button
+        class="lightbox__arrow lightbox__arrow--prev"
+        type="button"
+        aria-label="Попереднє фото"
+      >
+        ‹
+      </button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" alt="" />
+        <figcaption class="lightbox__caption"></figcaption>
+      </figure>
+      <button
+        class="lightbox__arrow lightbox__arrow--next"
+        type="button"
+        aria-label="Наступне фото"
+      >
+        ›
+      </button>
+    </dialog>
+
     <footer class="footer" id="site-footer"></footer>
 
     <script src="../js/main.js"></script>
-    <script src="../js/carousel.js"></script>
+    <script src="../js/about.js"></script>
     <script src="../js/footer.js"></script>
     <script src="../js/lang.js" defer></script>
   </body>
